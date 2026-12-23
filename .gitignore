@@ -1,0 +1,35 @@
+# Data and model checkpoints
+*.mat
+*.pth
+*.pt
+*.npy
+*.npz
+*.h5
+*.whl
+
+# Generated figures and outputs
+*.eps
+*.pdf
+*.png
+*.jpg
+*.jpeg
+!figures/*.png
+
+# Logs and temporary files
+*.log
+*.out
+*.tmp
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local environments
+.venv/
+venv/
+env/

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "NRCASPINNs: Nonlinear residual-connected adaptive sampling physics-informed neural networks for high-order rogue waves of the Kuralay-II equation"
+message: "If you use this code, please cite the paper below."
+authors:
+  - family-names: Wei
+    given-names: Zhenbang
+    affiliation: "School of Mathematics and Statistics, Nanjing University of Science and Technology"
+  - family-names: An
+    given-names: Hongli
+    affiliation: "School of Mathematics and Statistics, Nanjing University of Science and Technology"
+preferred-citation:
+  type: article
+  title: "Nonlinear residual-connected adaptive sampling physics-informed neural networks for high-order rogue waves of the Kuralay-II equation"
+  authors:
+    - family-names: Wei
+      given-names: Zhenbang
+    - family-names: An
+      given-names: Hongli
+  journal: "Communications in Theoretical Physics"
+  year: 2026
+  volume: 78
+  start: 115004
+  doi: "10.1088/1572-9494/ae9c1b"

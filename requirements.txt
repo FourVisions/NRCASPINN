@@ -1,0 +1,8 @@
+torch>=2.0
+numpy
+scipy
+matplotlib
+pyDOE
+
+# Optional: a few exploratory scripts import TensorFlow
+# tensorflow
